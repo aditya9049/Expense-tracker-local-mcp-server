@@ -1,0 +1,48 @@
+{
+  "Food": [
+    "Groceries",
+    "Dining Out",
+    "Tea & Snacks"
+  ],
+  "Transport": [
+    "Fuel",
+    "Public Transit",
+    "Auto/Rickshaw",
+    "Parking"
+  ],
+  "Housing": [
+    "Rent",
+    "Electricity",
+    "Water",
+    "Maintenance"
+  ],
+  "Entertainment": [
+    "Movies",
+    "OTT Subscriptions",
+    "Games",
+    "Outings"
+  ],
+  "Healthcare": [
+    "Doctor",
+    "Pharmacy",
+    "Lab Tests",
+    "Insurance"
+  ],
+  "Shopping": [
+    "Clothing",
+    "Electronics",
+    "Household",
+    "Online Shopping"
+  ],
+  "Education": [
+    "Courses",
+    "Books",
+    "Stationery"
+  ],
+  "Bills & Utilities": [
+    "Mobile Recharge",
+    "Internet",
+    "Credit Card"
+  ],
+  "Other": []
+}
